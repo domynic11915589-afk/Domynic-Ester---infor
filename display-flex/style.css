@@ -1,0 +1,80 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.bloco_1{
+    width: 100px;
+    height:100px;
+    margin:10px ;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: brown;
+}
+.bloco_2{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: blueviolet;
+}
+.bloco_3{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: palevioletred;
+}
+.bloco_4{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: blue;
+}
+.bloco_5{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: rgb(255, 51, 0);
+ }
+ .bloco_6{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: blueviolet;
+ }
+ .bloco_7{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: palevioletred;
+ }
+ .bloco_8{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    background-color: blue;
+ }
+ 
