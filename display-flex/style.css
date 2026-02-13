@@ -6,44 +6,44 @@
 
 }
 .bloco_1{
-    width: 100px;
-    height:100px;
+    width: 350px;
+    height:auto;
     margin:10px ;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: brown;
+    background-color: rgb(226, 25, 25);
 }
 .bloco_2{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: blueviolet;
+    background-color: rgb(226, 43, 43);
 }
 .bloco_3{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: palevioletred;
+    background-color: rgb(219, 2, 2);
 }
 .bloco_4{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: blue;
+    background-color: rgb(255, 0, 0);
 }
 .bloco_5{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
@@ -51,30 +51,34 @@
     background-color: rgb(255, 51, 0);
  }
  .bloco_6{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: blueviolet;
+    background-color: rgb(226, 43, 43);
  }
  .bloco_7{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: palevioletred;
+    background-color: rgb(228, 24, 24);
  }
  .bloco_8{
-    width: 100px;
-    height: 100px;
+    width: 300px;
+    height: auto;
     margin: 10px;
     padding: 10px;
     text-align: center;
     align-content: center;
-    background-color: blue;
+    background-color: rgb(255, 0, 0);
  }
  
+.discription{
+    margin-top: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
